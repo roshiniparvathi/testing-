@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Clone | Order Food Online</title>
+    <meta name="description" content="Order food from best restaurants in your neighborhood.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="nav-left">
+                <div class="logo">
+                   <svg width="40" height="50" viewBox="0 0 400 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M372.4 207.1C352.4 186.1 324.4 174.1 295.4 174.1H292.4C294.4 163.1 295.4 153.1 295.4 142.1C295.4 64.1 231.4 0.100037 153.4 0.100037C75.4 0.100037 11.4 64.1 11.4 142.1C11.4 151.1 12.4 159.1 14.4 168.1C5.4 177.1 0.4 189.1 0.4 202.1C0.4 227.1 21.4 248.1 46.4 248.1H292.4C322.4 248.1 350.4 235.1 371.4 213.1C371.4 211.1 372.4 209.1 372.4 207.1Z" fill="#FC8019"/>
+                        <path d="M46.4 286.1C21.4 286.1 0.4 307.1 0.4 332.1C0.4 345.1 6.4 357.1 15.4 366.1C13.4 375.1 12.4 383.1 12.4 392.1C12.4 470.1 76.4 534.1 154.4 534.1C232.4 534.1 296.4 470.1 296.4 392.1C296.4 381.1 295.4 371.1 293.4 361.1H296.4C325.4 361.1 353.4 349.1 373.4 328.1C374.4 326.1 374.4 324.1 373.4 322.1C352.4 300.1 324.4 288.1 295.4 286.1H46.4Z" fill="#FC8019"/>
+                    </svg>
+                    <span class="logo-text">SWIGGY</span>
+                </div>
+                <div class="location-picker">
+                    <span class="location-tag">Setup Your Location</span>
+                    <i class="arrow-down">▼</i>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-item"><span class="icon">🔍</span> Search</a>
+                <a href="#" class="nav-item"><span class="icon">📉</span> Offers <span class="badge">NEW</span></a>
+                <a href="#" class="nav-item"><span class="icon">ℹ️</span> Help</a>
+                <a href="#" class="nav-item"><span class="icon">👤</span> Sign In</a>
+                <a href="#" class="nav-item"><span class="icon">🛒</span> Cart</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section container">
+            <div class="promo-grid" id="promo-carousel">
+                <!-- Promo items will be injected by JS -->
+                <div class="skeleton-promo"></div>
+                <div class="skeleton-promo"></div>
+                <div class="skeleton-promo"></div>
+            </div>
+        </section>
+
+        <section class="categories-section container">
+            <h2 class="section-title">What's on your mind?</h2>
+            <div class="category-list" id="category-list">
+                <!-- Categories will be injected by JS -->
+            </div>
+        </section>
+
+        <section class="restaurants-section container" id="restaurants">
+            <div class="section-header">
+                <h2 class="section-title">Restaurants with online food delivery in Hyderabad</h2>
+                <div class="filters-bar">
+                    <button class="filter-btn active">Filter <span class="icon">⚡</span></button>
+                    <button class="filter-btn">Sort By</button>
+                    <button class="filter-btn">Fast Delivery</button>
+                    <button class="filter-btn">New on Swiggy</button>
+                    <button class="filter-btn">Ratings 4.0+</button>
+                    <button class="filter-btn">Pure Veg</button>
+                    <button class="filter-btn">Offers</button>
+                </div>
+            </div>
+            <div class="restaurant-grid" id="restaurant-grid">
+                <!-- Restaurant cards will be injected by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo inverted">
+                   <svg width="30" height="40" viewBox="0 0 400 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M372.4 207.1C352.4 186.1 324.4 174.1 295.4 174.1H292.4C294.4 163.1 295.4 153.1 295.4 142.1C295.4 64.1 231.4 0.100037 153.4 0.100037C75.4 0.100037 11.4 64.1 11.4 142.1C11.4 151.1 12.4 159.1 14.4 168.1C5.4 177.1 0.4 189.1 0.4 202.1C0.4 227.1 21.4 248.1 46.4 248.1H292.4C322.4 248.1 350.4 235.1 371.4 213.1C371.4 211.1 372.4 209.1 372.4 207.1Z" fill="white"/>
+                        <path d="M46.4 286.1C21.4 286.1 0.4 307.1 0.4 332.1C0.4 345.1 6.4 357.1 15.4 366.1C13.4 375.1 12.4 383.1 12.4 392.1C12.4 470.1 76.4 534.1 154.4 534.1C232.4 534.1 296.4 470.1 296.4 392.1C296.4 381.1 295.4 371.1 293.4 361.1H296.4C325.4 361.1 353.4 349.1 373.4 328.1C374.4 326.1 374.4 324.1 373.4 322.1C352.4 300.1 324.4 288.1 295.4 286.1H46.4Z" fill="white"/>
+                    </svg>
+                    <span class="logo-text">SWIGGY</span>
+                </div>
+                <p>© 2026 Bundl Technologies Pvt. Ltd</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Team</a>
+            </div>
+            <div class="footer-links">
+                <h4>Contact us</h4>
+                <a href="#">Help & Support</a>
+                <a href="#">Partner with us</a>
+                <a href="#">Ride with us</a>
+            </div>
+            <div class="footer-links">
+                <h4>Life at Swiggy</h4>
+                <a href="#">Explore</a>
+                <a href="#">Cultures</a>
+                <a href="#">Diversity</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
