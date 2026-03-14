@@ -1,0 +1,130 @@
+[2026-03-14T17:16:39.516Z] --- Starting Swiggy Clone Backend ---
+[2026-03-14T17:16:39.537Z] 
+🚀 Swiggy Clone Backend is LIVE on port 3000
+[2026-03-14T17:16:39.538Z] ➜ Local:    http://localhost:3000
+[2026-03-14T17:16:39.538Z] ➜ API Check: http://localhost:3000/api/restaurants
+
+[2026-03-14T17:19:45.488Z] --- Starting Swiggy Clone Backend ---
+[2026-03-14T17:19:45.505Z] 
+🚀 Swiggy Clone Backend is LIVE on port 3000
+[2026-03-14T17:19:45.506Z] ➜ Local:    http://localhost:3000
+[2026-03-14T17:19:45.507Z] ➜ API Check: http://localhost:3000/api/restaurants
+
+[2026-03-14T17:19:45.507Z] SERVER ERROR: Error: listen EADDRINUSE: address already in use 0.0.0.0:3000
+[2026-03-14T17:20:01.356Z] GET /
+[2026-03-14T17:20:01.372Z] GET /style.css
+[2026-03-14T17:20:01.373Z] GET /script.js
+[2026-03-14T17:20:01.429Z] GET /api/promos
+[2026-03-14T17:20:01.433Z] GET /api/categories
+[2026-03-14T17:20:01.435Z] GET /api/cart
+[2026-03-14T17:20:01.438Z] GET /api/restaurants
+[2026-03-14T17:20:01.447Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:20:01.448Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:20:01.454Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:20:01.455Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:20:01.460Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:20:01.462Z] GET /assets/restaurant_pizza_hub_1773501817580.png
+[2026-03-14T17:21:36.129Z] --- Starting Swiggy Clone Backend ---
+[2026-03-14T17:21:36.146Z] 
+🚀 Swiggy Clone Backend is LIVE on port 3000
+[2026-03-14T17:21:36.147Z] ➜ Local:    http://localhost:3000
+[2026-03-14T17:21:36.148Z] ➜ API Check: http://localhost:3000/api/restaurants
+
+[2026-03-14T17:22:36.356Z] GET /
+[2026-03-14T17:22:36.375Z] GET /style.css
+[2026-03-14T17:22:36.377Z] GET /script.js
+[2026-03-14T17:22:36.382Z] GET /api/promos
+[2026-03-14T17:22:36.385Z] GET /api/categories
+[2026-03-14T17:22:36.386Z] GET /api/restaurants
+[2026-03-14T17:22:36.388Z] GET /api/cart
+[2026-03-14T17:22:36.390Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:22:36.391Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:22:36.397Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:22:36.398Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:22:36.401Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:22:36.403Z] GET /assets/restaurant_pizza_hub_1773501817580.png
+[2026-03-14T17:22:39.388Z] GET /
+[2026-03-14T17:22:39.402Z] GET /style.css
+[2026-03-14T17:22:39.405Z] GET /script.js
+[2026-03-14T17:22:39.409Z] GET /api/promos
+[2026-03-14T17:22:39.410Z] GET /api/categories
+[2026-03-14T17:22:39.411Z] GET /api/restaurants
+[2026-03-14T17:22:39.413Z] GET /api/cart
+[2026-03-14T17:22:39.415Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:22:39.416Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:22:39.418Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:22:39.419Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:22:39.421Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:22:39.422Z] GET /assets/restaurant_pizza_hub_1773501817580.png
+[2026-03-14T17:22:40.178Z] GET /
+[2026-03-14T17:22:40.195Z] GET /style.css
+[2026-03-14T17:22:40.198Z] GET /script.js
+[2026-03-14T17:22:40.214Z] GET /api/promos
+[2026-03-14T17:22:40.216Z] GET /api/categories
+[2026-03-14T17:22:40.217Z] GET /api/restaurants
+[2026-03-14T17:22:40.219Z] GET /api/cart
+[2026-03-14T17:22:40.222Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:22:40.223Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:22:40.227Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:22:40.229Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:22:40.231Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:22:40.233Z] GET /assets/restaurant_pizza_hub_1773501817580.png
+[2026-03-14T17:23:31.180Z] --- Starting Swiggy Clone Backend ---
+[2026-03-14T17:23:31.198Z] 
+🚀 Swiggy Clone Backend is LIVE on port 3000
+[2026-03-14T17:23:31.199Z] ➜ Local:    http://localhost:3000
+[2026-03-14T17:23:31.200Z] ➜ API Check: http://localhost:3000/api/restaurants
+
+[2026-03-14T17:24:04.687Z] --- Starting Swiggy Clone Backend ---
+[2026-03-14T17:24:04.705Z] 
+🚀 Swiggy Clone Backend is LIVE on port 3000
+[2026-03-14T17:24:04.705Z] ➜ Local:    http://localhost:3000
+[2026-03-14T17:24:04.706Z] ➜ API Check: http://localhost:3000/api/restaurants
+
+[2026-03-14T17:24:04.706Z] SERVER ERROR: Error: listen EADDRINUSE: address already in use 0.0.0.0:3000
+[2026-03-14T17:24:11.206Z] GET /
+[2026-03-14T17:24:11.218Z] GET /style.css
+[2026-03-14T17:24:11.220Z] GET /script.js
+[2026-03-14T17:24:11.265Z] GET /api/promos
+[2026-03-14T17:24:11.268Z] GET /api/categories
+[2026-03-14T17:24:11.270Z] GET /api/restaurants
+[2026-03-14T17:24:11.272Z] GET /api/cart
+[2026-03-14T17:24:11.276Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:24:11.277Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:24:11.293Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:24:11.295Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:24:11.299Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:24:11.300Z] GET /assets/restaurant_pizza_hub_1773501817580.png
+[2026-03-14T17:26:13.103Z] --- Starting Swiggy Clone Backend ---
+[2026-03-14T17:26:13.120Z] 
+🚀 Swiggy Clone Backend is LIVE on port 3001
+[2026-03-14T17:26:13.121Z] ➜ Local:    http://localhost:3001
+[2026-03-14T17:26:13.122Z] ➜ API Check: http://localhost:3001/api/restaurants
+
+[2026-03-14T17:26:49.177Z] GET /
+[2026-03-14T17:26:49.192Z] GET /style.css
+[2026-03-14T17:26:49.195Z] GET /script.js
+[2026-03-14T17:26:49.240Z] GET /api/promos
+[2026-03-14T17:26:49.244Z] GET /api/categories
+[2026-03-14T17:26:49.246Z] GET /api/restaurants
+[2026-03-14T17:26:49.247Z] GET /api/cart
+[2026-03-14T17:26:49.270Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:26:49.271Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:26:49.277Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:26:49.278Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:26:49.281Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:26:49.282Z] GET /assets/restaurant_pizza_hub_1773501817580.png
+[2026-03-14T17:26:49.289Z] GET /favicon.ico
+[2026-03-14T17:26:59.759Z] GET /
+[2026-03-14T17:26:59.823Z] GET /style.css
+[2026-03-14T17:26:59.825Z] GET /script.js
+[2026-03-14T17:26:59.875Z] GET /api/promos
+[2026-03-14T17:26:59.877Z] GET /api/categories
+[2026-03-14T17:26:59.878Z] GET /api/restaurants
+[2026-03-14T17:26:59.879Z] GET /api/cart
+[2026-03-14T17:26:59.898Z] GET /assets/promo_banner_1_1773501766674.png
+[2026-03-14T17:26:59.899Z] GET /assets/promo_banner_2_1773501859775.png
+[2026-03-14T17:26:59.901Z] GET /assets/category_biryani_1773501798260.png
+[2026-03-14T17:26:59.905Z] GET /assets/category_north_indian_1773501938162.png
+[2026-03-14T17:26:59.911Z] GET /assets/category_burger_1773501952758.png
+[2026-03-14T17:26:59.912Z] GET /assets/restaurant_pizza_hub_1773501817580.png
